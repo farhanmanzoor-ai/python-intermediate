@@ -1,0 +1,28 @@
+# Creating a tuple
+student = ("Farhan", 22, "BSc AI", 8.5)
+
+print("Student details:", student)
+
+# Accessing elements
+print("Name:", student[0])
+print("Age:", student[1])
+
+# Tuple length
+print("Length:", len(student))
+
+# Tuple slicing
+print("First two:", student[:2])
+
+# Checking an element
+print("BSc AI" in student)
+
+# Count
+numbers = (10, 20, 10, 30, 10)
+print("Count:", numbers.count(10))
+
+# Index
+print("Index:", numbers.index(20))
+
+# Loop through tuple
+for item in student:
+    print(item)
