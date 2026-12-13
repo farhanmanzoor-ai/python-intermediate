@@ -1,0 +1,31 @@
+# Creating sets
+numbers = {10, 20, 30, 40, 20}
+
+print("Set:", numbers)
+
+# Adding elements
+numbers.add(50)
+print("After adding:", numbers)
+
+# Removing elements
+numbers.remove(20)
+print("After removing:", numbers)
+
+# Set length
+print("Length:", len(numbers))
+
+# Checking membership
+print(30 in numbers)
+
+# Set operations
+A = {1, 2, 3, 4}
+B = {3, 4, 5, 6}
+
+print("Union:", A | B)
+print("Intersection:", A & B)
+print("Difference:", A - B)
+print("Symmetric Difference:", A ^ B)
+
+# Loop through set
+for item in A:
+    print(item)
