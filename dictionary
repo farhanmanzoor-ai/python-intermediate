@@ -1,0 +1,42 @@
+# Creating a dictionary
+
+student = {
+    "name": "Farhan",
+    "age": 22,
+    "course": "BSc AI",
+    "semester": 3,
+    "marks": 85
+}
+
+# Display dictionary
+print("Student Details:", student)
+
+# Accessing values
+print("Name:", student["name"])
+print("Course:", student.get("course"))
+
+# Adding new value
+student["city"] = "Srinagar"
+
+# Updating value
+student["marks"] = 90
+
+print("Updated Dictionary:", student)
+
+# Display all keys
+print("Keys:", student.keys())
+
+# Display all values
+print("Values:", student.values())
+
+# Display key-value pairs
+print("Items:", student.items())
+
+# Removing an element
+student.pop("age")
+
+print("After removal:", student)
+
+# Loop through dictionary
+for key, value in student.items():
+    print(key, ":", value)
