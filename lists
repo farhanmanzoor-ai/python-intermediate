@@ -1,0 +1,34 @@
+# Creating a list
+numbers = [10, 20, 30, 40, 50]
+
+print("Original list:", numbers)
+
+# Accessing elements
+print("First element:", numbers[0])
+
+# Adding elements
+numbers.append(60)
+print("After append:", numbers)
+
+# Inserting elements
+numbers.insert(1, 15)
+print("After insert:", numbers)
+
+# Removing elements
+numbers.remove(30)
+print("After remove:", numbers)
+
+# Sorting
+numbers.sort()
+print("Sorted list:", numbers)
+
+# Reversing
+numbers.reverse()
+print("Reversed list:", numbers)
+
+# Length
+print("Total elements:", len(numbers))
+
+# Loop through list
+for num in numbers:
+    print(num)
