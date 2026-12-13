@@ -1,0 +1,64 @@
+# 1. Simple function
+
+def welcome():
+    print("Welcome to Python Programming")
+
+welcome()
+
+
+# 2. Function with parameters
+
+def greet(name):
+    print("Hello", name)
+
+greet("Farhan")
+
+
+# 3. Addition function
+
+def add(a, b):
+    print("Sum:", a + b)
+
+add(10, 20)
+
+
+# 4. Function with return
+
+def multiply(a, b):
+    return a * b
+
+result = multiply(5, 4)
+print("Multiplication:", result)
+
+
+# 5. Even or odd using function
+
+def check_even_odd(number):
+    if number % 2 == 0:
+        print("Even number")
+    else:
+        print("Odd number")
+
+check_even_odd(15)
+
+
+# 6. Find largest number
+
+def largest(a, b, c):
+    if a >= b and a >= c:
+        return a
+    elif b >= a and b >= c:
+        return b
+    else:
+        return c
+
+print("Largest:", largest(10, 25, 15))
+
+
+# 7. Multiplication table using function
+
+def table(number):
+    for i in range(1, 11):
+        print(number, "x", i, "=", number * i)
+
+table(5)
